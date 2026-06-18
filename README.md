@@ -1,0 +1,1 @@
+# Java-Push-Notifier\n\n## Overview\nEnterprise-grade push notifier implementation in Java.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Java-Push-Notifier.git\ncd Java-Push-Notifier\n# Build instructions depend on the language\n```\n
